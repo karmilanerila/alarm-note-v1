@@ -15,7 +15,7 @@ LINE = (
 
 
 def check_line(line: str) -> None:
-    """Enforce the published gate before anything is written."""
+    """Enforce the published 1-160 character gate before writing."""
     if not 1 <= len(line) <= 160:
         raise ValueError("line outside the 1-160 character gate")
     if "\n" in line or not line.strip():
